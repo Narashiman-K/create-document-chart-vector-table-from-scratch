@@ -2,37 +2,6 @@
 
 A React application demonstrating how to create dynamic chart annotations using Nutrient Web SDK (formerly PSPDFKit). This project showcases programmatic PDF generation with interactive line charts rendered as PDF annotations.
 
-## Author
-
-**Narashiman K**
-[LinkedIn Profile](https://www.linkedin.com/in/narashimank/)
-
-## What This Project Does
-
-This application demonstrates the following capabilities:
-
-- **Programmatic PDF Generation**: Creates a blank PDF document dynamically using PDF specification
-- **Chart Rendering with Annotations**: Draws a complete line chart using Nutrient Web SDK annotations including:
-  - X and Y axes
-  - Data points with markers
-  - Polyline connecting data points
-  - Grid lines
-  - Axis labels (Months and Values)
-  - Data value labels
-- **Custom Toolbar Button**: Adds a custom "Add Page" button to dynamically add new pages to the PDF
-- **Annotation Flattening**: Conditionally flattens annotations based on user permissions
-- **React Integration**: Built with React 19 and Vite for modern development workflow
-
-## Features
-
-- Interactive line chart with 12 months of data
-- Blue polyline with circular data point markers
-- Horizontal and vertical grid lines
-- Labeled axes
-- Custom toolbar functionality
-- CDN-based Nutrient Web SDK integration
-- No external PDF file required - generates PDF in memory
-
 ## Prerequisites
 
 Before you begin, ensure you have the following installed:
@@ -46,8 +15,8 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
-cd nutrient-vite-cdn-general
+git clone https://github.com/Narashiman-K/create-document-chart-vector-table-from-scratch.git
+cd create-document-chart-vector-table-from-scratch
 ```
 
 ### 2. Install Dependencies
@@ -139,6 +108,37 @@ nutrient-vite-cdn-general/
 ├── README.md                   # This file
 └── vite.config.js             # Vite configuration
 ```
+
+**Screenshot** : 
+<img width="2496" height="1369" alt="Chart_table" src="https://github.com/user-attachments/assets/cd8d256f-3ed8-47a0-ac4a-7f676faa4779" />
+
+
+## What This Project Does
+
+This application demonstrates the following capabilities:
+
+- **Programmatic PDF Generation**: Creates a blank PDF document dynamically using PDF specification
+- **Chart Rendering with Annotations**: Draws a complete line chart using Nutrient Web SDK annotations including:
+  - X and Y axes
+  - Data points with markers
+  - Polyline connecting data points
+  - Grid lines
+  - Axis labels (Months and Values)
+  - Data value labels
+- **Custom Toolbar Button**: Adds a custom "Add Page" button to dynamically add new pages to the PDF
+- **Annotation Flattening**: Conditionally flattens annotations based on user permissions
+- **React Integration**: Built with React 19 and Vite for modern development workflow
+
+## Features
+
+- Interactive line chart with 12 months of data
+- Blue polyline with circular data point markers
+- Horizontal and vertical grid lines
+- Labeled axes
+- Custom toolbar functionality
+- CDN-based Nutrient Web SDK integration
+- No external PDF file required - generates PDF in memory
+
 
 ## Key Components
 
@@ -268,5 +268,6 @@ For technical support with Nutrient Web SDK:
 - Email: [Sales@nutrient.io](mailto:Sales@nutrient.io)
 
 ---
+## Author
 
-**Made with ❤️ using Nutrient Web SDK**
+[**Narashiman K** - LinkedIn Profile](https://www.linkedin.com/in/narashimank/)
